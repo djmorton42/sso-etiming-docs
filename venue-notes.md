@@ -73,7 +73,7 @@ Wood benches.
 
 ### Transponder loop
 
-The transponder wire did not read the full loop. Only the inner half responded. Interference is a possible cause; that has not been confirmed.
+The transponder wire did not read the full loop. Only the inner half responded. Interference is a possible cause; that has not been confirmed. The layout and the full-length check are in [Transponder loop installation]({{ '/mylaps-transponder-loop.html' | relative_url }}).
 
 ## Toronto
 
