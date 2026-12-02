@@ -24,7 +24,7 @@ Practical guides for setting up, maintaining, and troubleshooting our photofinis
   Wire the starter pistol's three-pin XLR timing branch to the MYLAPS decoder's D-sub 15 auxiliary port. Includes the pin connections, the local 8-to-13 jumper, and the checks that confirm a start.
 
 - **[Transponder loop installation]({{ '/mylaps-transponder-loop.html' | relative_url }})**  
-  Cut the finish-line detection loop into the ice and run it over the boards to the receiver box. Places the loop center 8 in before the leading edge so an ankle transponder matches the blade at the line.
+  Cut the finish-line detection loop into the ice and run it to the receiver box, over the boards for a meet or through them for a permanent install. Places the loop center 8 in before the leading edge so an ankle transponder matches the blade at the line.
 
 ## Venue notes
 
