@@ -26,6 +26,11 @@ Practical guides for setting up, maintaining, and troubleshooting our photofinis
 - **[Transponder loop installation]({{ '/mylaps-transponder-loop.html' | relative_url }})**  
   Cut the finish-line detection loop into the ice and run it to the receiver box, over the boards for a meet or through them for a permanent install. Places the loop center 8 in before the leading edge so an ankle transponder matches the blade at the line.
 
+## Troubleshooting
+
+- **[GCPV and network drives]({{ '/gcpv-network-drives.html' | relative_url }})**  
+  Point GCPV at the Photofinish directory when Windows hides a mapped network drive from programs running as administrator.
+
 ## Venue notes
 
 - **[Venue notes]({{ '/venue-notes.html' | relative_url }})**  
