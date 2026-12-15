@@ -15,6 +15,7 @@ Distances, lens choices, and placements below come from setup at that rink. A da
 | --- | --- | --- | --- | --- | --- |
 | [Brampton](#brampton) | — | No good place to put the camera. Announcer-booth glass blocks the obvious platform. | — | — | — |
 | [Cambridge](#cambridge) | Drops after about 4 hours; otherwise adequate for streaming. | — | — | Wires can run around the back of the arena. | — |
+| [Gloucester](#gloucester) | Poor venue Wi-Fi. Phone hotspot is fast; streamed at about 5000 kbps. | Far side: telephoto on the railing. Announcer's desk: wide-angle on a tripod. | National meet: ice level in the penalty box and benches. Very tight. | 250 ft Ethernet around the rink to a switch, then about 150 ft to the desk. Wires taped down around the back. Transponder loop worked well. | Fine to leave equipment set up; arena is locked. |
 | [Hamilton](#hamilton) | — | — | — | — | Pack up each night, even if the rink is locked. |
 | [Kingston](#kingston) | Poor Wi-Fi. | Opposite side of the rink; wide-angle lens. | Raised porch. | About 250 ft of Ethernet around the boards, through the netting, to a switch, then up to the desk. | — |
 | [Ottawa](#ottawa) | — | — | Wood benches. | Transponder loop: only the inner half responded. | Usually no overnight rink access. Set up and tear down each day of a two-day meet. |
@@ -36,6 +37,45 @@ Venue Wi-Fi drops after about four hours and has to be reconnected. Apart from t
 ### Cabling
 
 Cables can be run around the back of the arena.
+
+## Gloucester
+
+Bob MacQuarrie Arena. This is a different rink from the [Ottawa](#ottawa) entry.
+
+### Network
+
+Venue Wi-Fi is poor. A phone hotspot gets good speed; use it for livestreaming and any other internet access. The livestream ran at about 5000 kbps over the hotspot.
+
+### Camera
+
+Two cameras:
+
+- **Far side:** telephoto lens, mounted to the railing.
+- **Announcer's desk:** wide-angle lens on a tripod.
+
+### Timing desk
+
+At a national meet, the timing desk and the competition stewards sat at ice level in the penalty box and the benches. With all the officials there, space was very tight.
+
+The balcony has only a few wooden benches for seating.
+
+### Power
+
+There is power under the announcer's desk and in the announcer's booth. The booth outlet powered the switch.
+
+### Cabling
+
+Ethernet and the starter gun and speaker wire are easy to run around the arena. Tape the wires down around the back of the arena.
+
+The far camera used about 250 feet of Ethernet around the rink to a switch, then about another 150 feet to the timing desk.
+
+### Transponder loop
+
+The transponder wire worked well.
+
+### Overnight
+
+It is fine to leave the e-timing equipment set up overnight. The arena is locked.
 
 ## Hamilton
 
