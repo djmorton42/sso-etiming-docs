@@ -36,6 +36,11 @@ Practical guides for setting up, maintaining, and troubleshooting our photofinis
 - **[Venue notes]({{ '/venue-notes.html' | relative_url }})**  
   What to expect at each rink: network, camera placement, timing desk, cable runs, transponder loop, and overnight access.
 
+## Reference
+
+- **[Useful translations]({{ '/useful-translations.html' | relative_url }})**  
+  Québec French wording for the bilingual results and overlay views and the saved announcements, with where each phrase appears.
+
 <!-- Add future guides using the same pattern:
 - **[Guide title]({{ '/guide-filename.html' | relative_url }})**  
   Briefly describe what the guide helps the reader do.
