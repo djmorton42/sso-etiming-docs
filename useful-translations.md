@@ -14,7 +14,7 @@ The live copy is in `shared/french-text.js` in the view package (Weblynx2-Sso-Vi
 | English | French | Where it appears |
 | --- | --- | --- |
 | Startlist | Liste de départ | Badge above the event name: STARTLIST · LISTE DE DÉPART |
-| Unofficial results | Résultats non-officiels | Badge above the event name |
+| Unofficial results | Résultats non officiels | Badge above the event name |
 | Advancement | Avancement | Second line of the event name: ADVANCEMENT · AVANCEMENT (2 + 2) |
 | Lane 3 | Couloir 3 | Small second line under the lane on each start list row |
 | Pending | En attente | Results row for a skater who has not finished, on two lines |
