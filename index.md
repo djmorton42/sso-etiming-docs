@@ -42,7 +42,7 @@ Practical guides for setting up, maintaining, and troubleshooting our photofinis
 ## Reference
 
 - **[MyLaps data protocols: what we learned]({{ '/mylaps-timing-protocols.html' | relative_url }})**  
-  How gun starts and passings travel from the MyLaps decoder to Timing & Scoring and on to FinishLynx or ShadowLynx. Includes the exporter messages, the decoder's ports, discovery and P3 format, FinishLynx's AMB and MYLAPS X2 text protocol and why it is not P3, and what is still unknown.
+  How gun starts and passings travel from the MyLaps decoder to Timing & Scoring and on to FinishLynx. Includes the exporter messages, the decoder's ports, discovery and P3 format, FinishLynx's AMB and MYLAPS X2 text protocol and why it is not P3, and what is still unknown.
 
 - **[FinishLynx remote control: what we learned]({{ '/finishlynx-remote-control.html' | relative_url }})**  
   How the FinishLynx remote-control protocol behaves on our equipment, and the commands to open a race, find a time's column in the image, and export the camera images. Includes what differs from the protocol document.

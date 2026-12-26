@@ -1,36 +1,36 @@
 ---
 title: "MyLaps data protocols: what we learned"
-description: "How gun starts and transponder passings travel from the MyLaps decoder to Timing & Scoring and on to FinishLynx or ShadowLynx, and why FinishLynx's AMB and MYLAPS X2 devices cannot read the decoder's P3, from tests on our equipment in December 2026."
+description: "How gun starts and transponder passings travel from the MyLaps decoder to Timing & Scoring and on to FinishLynx, and why FinishLynx's AMB and MYLAPS X2 devices cannot read the decoder's P3, from tests on our equipment in December 2026."
 ---
 
 # MyLaps data protocols: what we learned
 
-**ShadowLynx** takes the place of FinishLynx as the receiver of gun starts and transponder passings from MyLaps **Timing & Scoring (T&S)**. To build it, we captured and decoded the traffic on our timing LAN. This page records what we found, so that the next person does not have to capture it again.
+Gun starts and transponder passings travel from the MyLaps decoder to MyLaps **Timing & Scoring (T&S)**, and from T&S to FinishLynx. We captured and decoded that traffic on our timing LAN. This page records what we found, so that the next person does not have to capture it again.
 
 Two connections carry the timing data today, and we tested a third that FinishLynx offers:
 
-| Connection | From | To | Used by ShadowLynx | Status |
-| --- | --- | --- | --- | --- |
-| **Exporter** | T&S | FinishLynx or ShadowLynx, TCP 3097 | Yes | Fully decoded |
-| **Decoder** | MyLaps box (APEX Lite) | T&S, TCP 3009; or any client, TCP 5403 | No | Partly decoded; the T&S session is encrypted |
-| **AMB text** | A decoder | FinishLynx's **AMB** and **MYLAPS X2** LapTime devices, TCP 5100 | No | Decoded; our box does not speak it |
+| Connection | From | To | Status |
+| --- | --- | --- | --- |
+| **Exporter** | T&S | FinishLynx, TCP 3097 | Fully decoded |
+| **Decoder** | MyLaps box (APEX Lite) | T&S, TCP 3009; or any client, TCP 5403 | Partly decoded; the T&S session is encrypted |
+| **AMB text** | A decoder | FinishLynx's **AMB** and **MYLAPS X2** LapTime devices, TCP 5100 | Decoded; our box does not speak it |
 
 The exporter was decoded from a capture in early December 2026. The decoder was examined on 2026-12-24 with a capture on the T&S computer and with direct `nc` connections to the box. The same day, we pointed FinishLynx's AMB and MYLAPS X2 devices at a test server that posed as a decoder, and recorded every byte. Each statement below was observed in those tests unless it says otherwise.
 
 ## Key findings
 
-- **The exporter is the only source we can read that has both the gun start and the passings.** That is why ShadowLynx sits behind T&S instead of talking to the box directly.
+- **The exporter is the only source we can read that has both the gun start and the passings.** A receiver that talks to the box directly gets passings only.
 - **The box's open P3 port (TCP 5403) gives passings but no gun start.** The box registered the gun on its display, but sent only status messages on that connection.
 - **T&S talks to the box over an encrypted session (TCP 3009).** We can see the timing and size of each message, but not its content.
 - **Passing times from the box are local time, not UTC.**
 - **FinishLynx cannot read P3.** Its AMB and MYLAPS X2 LapTime devices both speak an older AMB text protocol on TCP 5100. Sent P3 and text over the same connection, they showed only the text passings. Our box does not accept connections on 5100, so FinishLynx cannot connect to it directly.
 - **Passings can arrive out of order.** When two transponders crossed together, the later one arrived first. Always sort by time.
 
-## Exporter: T&S to FinishLynx or ShadowLynx
+## Exporter: T&S to FinishLynx
 
 ### Connection
 
-- T&S is the TCP **client**; the receiver listens. FinishLynx listens on port **3097**.
+- T&S is the TCP **client**; FinishLynx, the receiver, listens on port **3097**. Any program that listens on that port and answers the same way receives the same data.
 - Messages are ASCII: `<sender>@<command>@<field>@...@$`. T&S adds CR LF after the `$`; FinishLynx does not.
 - One TCP packet can hold more than one message, so a receiver must split on `$`, not on packets.
 - The sender name is the T&S location name (`Untitled Location` in our capture).
@@ -270,7 +270,7 @@ Something must translate between them: T&S, as today, or a bridge that reads P3 
 
 ## What this means for meets
 
-- Keep **T&S running and exporting** to ShadowLynx (or FinishLynx) on TCP 3097. It is the only readable source of gun starts.
+- Keep **T&S running and exporting** to FinishLynx on TCP 3097. It is the only readable source of gun starts.
 - Leave **broadcast traffic** enabled on the timing LAN so T&S can discover the box.
 - Do not set FinishLynx's LapTime device to AMB or MYLAPS X2 for our box. Use the **MYLAPS** device type with the T&S exporter.
 - If something reads passings straight from the box on TCP 5403, it must sort by time and treat times as local, and it still needs the gun from elsewhere.
