@@ -5,7 +5,7 @@ description: "Wire the starter pistol's three-pin XLR timing branch to the MYLAP
 
 # Starter timing cable: XLR to MYLAPS D-sub 15
 
-This adapter connects the three-pin XLR timing branch of the starter pistol’s breakout cable to the MYLAPS ProChip Smart Decoder’s two-row D-sub 15 auxiliary port. The breakout cable plugs into the pistol’s four-pin XLR output and separates it into a three-pin XLR timing connection and a 3.5 mm audio plug for the speaker.
+This adapter connects the three-pin XLR timing branch of the starter pistol’s breakout cable to the MYLAPS ProChip Smart Decoder’s two-row D-sub 15 auxiliary port. The breakout cable plugs into the pistol’s four-pin XLR output and separates it into a three-pin XLR timing connection and a 3.5 mm audio plug for the speaker. Where this adapter sits in the two-start layout, with the EncRadios and the start-select switch, is on the [starter gun page]({{ '/starter-gun-two-starts.html' | relative_url }}).
 
 ## Wiring diagram
 
