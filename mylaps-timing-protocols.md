@@ -1,18 +1,18 @@
 ---
 title: "MyLaps data protocols: what we learned"
-description: "How gun starts and transponder passings travel from the MyLaps decoder to Timing & Scoring and on to FinishLynx, and why FinishLynx's AMB and MYLAPS X2 devices cannot read the decoder's P3, from tests on our equipment in December 2026."
+description: "How gun starts and transponder passings travel from the MyLaps ProChip Smart Decoder to Timing & Scoring and on to FinishLynx, and why FinishLynx's AMB and MYLAPS X2 devices cannot read the decoder's P3, from tests on our equipment in December 2026."
 ---
 
 # MyLaps data protocols: what we learned
 
-Gun starts and transponder passings travel from the MyLaps decoder to MyLaps **Timing & Scoring (T&S)**, and from T&S to FinishLynx. We captured and decoded that traffic on our timing LAN. This page records what we found, so that the next person does not have to capture it again.
+Gun starts and transponder passings travel from the **MyLaps ProChip Smart Decoder** (below, "the box") to MyLaps **Timing & Scoring (T&S)**, and from T&S to FinishLynx. We captured and decoded that traffic on our timing LAN. This page records what we found, so that the next person does not have to capture it again.
 
 Two connections carry the timing data today, and we tested a third that FinishLynx offers:
 
 | Connection | From | To | Status |
 | --- | --- | --- | --- |
 | **Exporter** | T&S | FinishLynx, TCP 3097 | Fully decoded |
-| **Decoder** | MyLaps box (APEX Lite) | T&S, TCP 3009; or any client, TCP 5403 | Partly decoded; the T&S session is encrypted |
+| **Decoder** | MyLaps ProChip Smart Decoder | T&S, TCP 3009; or any client, TCP 5403 | Partly decoded; the T&S session is encrypted |
 | **AMB text** | A decoder | FinishLynx's **AMB** and **MYLAPS X2** LapTime devices, TCP 5100 | Decoded; our box does not speak it |
 
 The exporter was decoded from a capture in early December 2026. The decoder was examined on 2026-12-24 with a capture on the T&S computer and with direct `nc` connections to the box. The same day, we pointed FinishLynx's AMB and MYLAPS X2 devices at a test server that posed as a decoder, and recorded every byte. Each statement below was observed in those tests unless it says otherwise.
@@ -64,9 +64,9 @@ Each record is 39 characters at fixed positions, for example `TL9306020:57:59.45
 | 31 | 6 | `261202` | Date, YYMMDD |
 | 37 | 2 | `A9` | Checksum: sum of the first 37 bytes, modulo 256, in hex |
 
-## Decoder: the MyLaps box
+## Decoder: the MyLaps ProChip Smart Decoder
 
-Our box is an **APEX Lite, software 3.5.0**.
+We tested one MyLaps ProChip Smart Decoder, software 3.5.0. It reports its model as `apex_lite` in its session with T&S, and as `APEXL` in discovery. Other decoders or software versions may behave differently.
 
 ### Ports
 
