@@ -59,7 +59,7 @@ Each record is 39 characters at fixed positions, for example `TL9306020:57:59.45
 | --- | --- | --- | --- |
 | 0 | 7 | `TL93060` | Transponder code, without the `-` the box uses |
 | 7 | 12 | `20:57:59.457` | Local time of the passing |
-| 19 | 8 | ` 1 04423` | Unknown. Possibly a loop number (`1`), hit count (`04`) and signal (`423`) |
+| 19 | 8 | `␣1␣04423` (␣ is a space) | Unknown. Possibly a loop number (`1`), hit count (`04`) and signal (`423`) |
 | 27 | 4 | `44BD` | Hex counter, up by 1 per passing |
 | 31 | 6 | `261202` | Date, YYMMDD |
 | 37 | 2 | `A9` | Checksum: sum of the first 37 bytes, modulo 256, in hex |
