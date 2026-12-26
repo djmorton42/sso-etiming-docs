@@ -21,7 +21,7 @@ Practical guides for setting up, maintaining, and troubleshooting our photofinis
   Configure local DNS and NTP on Capture so the MYLAPS decoder can synchronize its clock on the isolated timing LAN. Includes setup instructions, meet-day checks, and troubleshooting.
 
 - **[Starter gun: two starts with MyLaps and EncRadio]({{ '/starter-gun-two-starts.html' | relative_url }})**  
-  How one pistol feeds the speaker, the EncRadio at each start, and the MyLaps decoder. Includes the signal path and the connector at each joint.
+  How one pistol feeds the starter horn and EncRadio at each start, and the MyLaps decoder. Includes the signal path and the connector at each joint.
 
 - **[Starter timing cable: XLR to MYLAPS D-sub 15]({{ '/mylaps-xlr-db15-wiring.html' | relative_url }})**  
   Wire the starter pistol's three-pin XLR timing branch to the MYLAPS decoder's D-sub 15 auxiliary port. Includes the pin connections, the local 8-to-13 jumper, and the checks that confirm a start.
