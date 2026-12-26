@@ -1,13 +1,13 @@
 ---
-title: "FinishLynx remote control: what we learned"
-description: "How the FinishLynx remote-control protocol behaves on our equipment, and how to use it to open a race, locate times in the image, and export the camera images."
+title: "FinishLynx remote control"
+description: "How the FinishLynx remote-control protocol behaves in FinishLynx 13.10, and how to use it to open a race, locate times in the image, and export the camera images."
 ---
 
-# FinishLynx remote control: what we learned
+# FinishLynx remote control
 
 FinishLynx can be driven over TCP with its **remote-control protocol**: open an event, move the hash line, read image details, and export a camera's image. Together these let another program export a race's finish image and find the pixel column of any time in it, for example to draw its own lines and labels.
 
-This page records how the protocol behaves in practice. Several points differ from what the protocol document suggests. Everything here was confirmed on our FinishLynx in December 2026 unless it says otherwise.
+This page records how the protocol behaves in practice. Several points differ from what the protocol document suggests. Everything here was confirmed on FinishLynx 13.10 unless it says otherwise.
 
 ## Before you start
 

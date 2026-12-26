@@ -1,9 +1,9 @@
 ---
-title: "MyLaps data protocols: what we learned"
-description: "How gun starts and transponder passings travel from the MyLaps ProChip Smart Decoder to Timing & Scoring and on to FinishLynx, and why FinishLynx's AMB and MYLAPS X2 devices cannot read the decoder's P3, from tests on our equipment in December 2026."
+title: "MyLaps data protocols"
+description: "How gun starts and transponder passings travel from the MyLaps ProChip Smart Decoder to Timing & Scoring and on to FinishLynx, and why FinishLynx's AMB and MYLAPS X2 devices cannot read the decoder's P3, from tests with decoder software 3.5.0, FinishLynx 13.10 and the latest Timing & Scoring."
 ---
 
-# MyLaps data protocols: what we learned
+# MyLaps data protocols
 
 Gun starts and transponder passings travel from the **MyLaps ProChip Smart Decoder** (below, "the box") to MyLaps **Timing & Scoring (T&S)**, and from T&S to FinishLynx. We captured and decoded that traffic on our timing LAN. This page records what we found, so that the next person does not have to capture it again.
 
@@ -15,7 +15,7 @@ Two connections carry the timing data today, and we tested a third that FinishLy
 | **Decoder** | MyLaps ProChip Smart Decoder | T&S, TCP 3009; or any client, TCP 5403 | Partly decoded; the T&S session is encrypted |
 | **AMB text** | A decoder | FinishLynx's **AMB** and **MYLAPS X2** LapTime devices, TCP 5100 | Decoded; our box does not speak it |
 
-The exporter was decoded from a capture in early December 2026. The decoder was examined on 2026-12-24 with a capture on the T&S computer and with direct `nc` connections to the box. The same day, we pointed FinishLynx's AMB and MYLAPS X2 devices at a test server that posed as a decoder, and recorded every byte. Each statement below was observed in those tests unless it says otherwise.
+The exporter was decoded from a capture of the latest release of MyLaps Timing & Scoring as of December 2026; its version number was not recorded. The decoder was examined with a capture on the T&S computer and with direct `nc` connections to the box. The AMB and MYLAPS X2 devices of FinishLynx 13.10 were pointed at a test server that posed as a decoder, and every byte was recorded. Each statement below was observed in those tests unless it says otherwise.
 
 ## Key findings
 
