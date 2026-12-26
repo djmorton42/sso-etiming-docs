@@ -5,7 +5,7 @@ description: "How gun starts and transponder passings travel from the MyLaps Pro
 
 # MyLaps data protocols
 
-Gun starts and transponder passings travel from the **MyLaps ProChip Smart Decoder** (below, "the box") to MyLaps **Timing & Scoring (T&S)**, and from T&S to FinishLynx. We captured and decoded that traffic on our timing LAN. This page records what we found, so that the next person does not have to capture it again.
+Gun starts and transponder passings travel from the **MyLaps ProChip Smart Decoder** (below, "the box") to MyLaps **Timing & Scoring (T&S)**, and from T&S to FinishLynx. We captured and decoded that traffic on our timing LAN.
 
 Two connections carry the timing data today, and we tested a third that FinishLynx offers:
 

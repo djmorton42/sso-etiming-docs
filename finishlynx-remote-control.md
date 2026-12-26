@@ -7,7 +7,7 @@ description: "How the FinishLynx remote-control protocol behaves in FinishLynx 1
 
 FinishLynx can be driven over TCP with its **remote-control protocol**: open an event, move the hash line, read image details, and export a camera's image. Together these let another program export a race's finish image and find the pixel column of any time in it, for example to draw its own lines and labels.
 
-This page records how the protocol behaves in practice. Several points differ from what the protocol document suggests. Everything here was confirmed on FinishLynx 13.10 unless it says otherwise.
+Several points differ from what the protocol document suggests. Everything here was confirmed on FinishLynx 13.10 unless it says otherwise.
 
 ## Before you start
 
